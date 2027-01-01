@@ -1,0 +1,11 @@
+name: dummy7780
+on:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    environment: prod-7720
+    steps:
+      - run: echo dummy
